@@ -26,11 +26,11 @@ const businesses = [
     },
     {
         id: 4,
-        name: "Awami Cloth Depot",
-        category: "Shopping & Fashion",
-        description: "A local clothing and fabric shop listing.",
-        location: "Muzaffargarh, Punjab",
-        image: "images/awami.jpg"
+        name: "Local Peshawari Silk",
+        category: "Shopping & Fashion",      
+        description: "Discover beautiful Peshawari silk fabrics and traditional clothing with elegant designs.",
+        location: "Muzaffargarh, Pakistan",
+        image: "images/peshawari-silk.jpg"
     },
     {
         id: 5,
