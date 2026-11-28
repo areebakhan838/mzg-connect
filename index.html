@@ -1,0 +1,263 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MZG Connect | Discover Muzaffargarh</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#" class="logo">
+            <span class="logo-icon">M</span>
+            <span>MZG <strong>Connect</strong></span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+        <nav id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#businesses">Businesses</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#contact" class="nav-button">List Your Business</a>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <span class="hero-tag">WELCOME TO MUZAFFARGARH</span>
+
+            <h1>Discover the Best<br>of <span>Muzaffargarh.</span></h1>
+
+            <p>
+                Explore local businesses, discover new places,
+                and connect with the services your city has to offer.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#categories" class="primary-btn">Explore Categories →</a>
+                <a href="#businesses" class="secondary-btn">Explore Businesses</a>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <h3>10+</h3>
+                    <p>Local Businesses</p>
+                </div>
+                <div>
+                    <h3>6</h3>
+                    <p>Categories</p>
+                </div>
+                <div>
+                    <h3>01</h3>
+                    <p>Connected City</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CATEGORIES -->
+    <section class="section categories-section" id="categories">
+        <div class="section-heading">
+            <span class="eyebrow">EXPLORE THE CITY</span>
+            <h2>Explore Our Categories</h2>
+            <p>Find exactly what you are looking for in Muzaffargarh.</p>
+        </div>
+
+        <div class="category-grid">
+
+            <a href="#businesses" class="category-card" data-category="Food & Restaurants">
+                <img src="images/food.jpg" alt="Food and restaurants">
+                <div class="category-info">
+                    <h3>Food & Restaurants</h3>
+                    <p>Discover local food and dining places.</p>
+                </div>
+            </a>
+
+            <a href="#businesses" class="category-card" data-category="Shopping & Fashion">
+                <img src="images/shopping.jpg" alt="Shopping and fashion">
+                <div class="category-info">
+                    <h3>Shopping & Fashion</h3>
+                    <p>Explore clothing and shopping stores.</p>
+                </div>
+            </a>
+
+            <a href="#businesses" class="category-card" data-category="Healthcare">
+                <img src="images/healthcare.jpg" alt="Healthcare">
+                <div class="category-info">
+                    <h3>Healthcare</h3>
+                    <p>Find hospitals and healthcare services.</p>
+                </div>
+            </a>
+
+            <a href="#businesses" class="category-card" data-category="Education">
+                <img src="images/education.jpg" alt="Education">
+                <div class="category-info">
+                    <h3>Education</h3>
+                    <p>Discover schools and educational institutes.</p>
+                </div>
+            </a>
+
+            <a href="#businesses" class="category-card" data-category="Beauty & Lifestyle">
+                <img src="images/beauty.jpg" alt="Beauty and lifestyle">
+                <div class="category-info">
+                    <h3>Beauty & Lifestyle</h3>
+                    <p>Explore salons and lifestyle services.</p>
+                </div>
+            </a>
+
+            <a href="#businesses" class="category-card" data-category="Technology">
+                <img src="images/technology.jpg" alt="Technology">
+                <div class="category-info">
+                    <h3>Technology</h3>
+                    <p>Find computer and technology services.</p>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- BUSINESS LISTINGS -->
+    <section class="section business-section" id="businesses">
+
+        <div class="section-heading">
+            <span class="eyebrow">LOCAL DIRECTORY</span>
+            <h2>Discover Local Businesses</h2>
+            <p>Explore businesses and services around Muzaffargarh.</p>
+        </div>
+
+        <div class="search-area">
+            <input type="text" id="searchInput"
+                placeholder="Search businesses or categories...">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="All">All</button>
+            <button class="filter-btn" data-filter="Food & Restaurants">Food</button>
+            <button class="filter-btn" data-filter="Shopping & Fashion">Shopping</button>
+            <button class="filter-btn" data-filter="Healthcare">Healthcare</button>
+            <button class="filter-btn" data-filter="Education">Education</button>
+            <button class="filter-btn" data-filter="Beauty & Lifestyle">Beauty</button>
+            <button class="filter-btn" data-filter="Technology">Technology</button>
+        </div>
+
+        <div class="business-grid" id="businessGrid">
+            <!-- Business cards are generated by JavaScript -->
+        </div>
+
+        <p class="no-results" id="noResults">
+            No businesses found. Try another search.
+        </p>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+        <div class="about-image">
+            <img src="images/about-city.jpg" alt="Muzaffargarh city">
+        </div>
+
+        <div class="about-content">
+            <span class="eyebrow">ABOUT MZG CONNECT</span>
+            <h2>Connecting People With Local Businesses</h2>
+
+            <p>
+                MZG Connect is a local business discovery platform
+                designed to bring the businesses of Muzaffargarh
+                together in one convenient place.
+            </p>
+
+            <p>
+                Our goal is to make it easier for people to discover
+                local services, explore businesses, and support
+                the growing local community.
+            </p>
+
+            <a href="#businesses" class="primary-btn">Explore Businesses →</a>
+        </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+        <div class="section-heading">
+            <span class="eyebrow">GET IN TOUCH</span>
+            <h2>Connect With Us</h2>
+            <p>Have a business you want to feature? We'd love to hear from you.</p>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+            <input type="text" id="contactName" placeholder="Your Name" required>
+            <input type="email" id="contactEmail" placeholder="Your Email" required>
+            <input type="text" id="contactBusiness" placeholder="Business Name (Optional)">
+            <textarea id="contactMessage" placeholder="Write your message..." required></textarea>
+            <button type="submit" class="primary-btn">Send Message</button>
+            <p id="formMessage"></p>
+        </form>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <a href="#" class="logo footer-logo">
+                <span class="logo-icon">M</span>
+                <span>MZG <strong>Connect</strong></span>
+            </a>
+
+            <p>Discover. Connect. Support Local.</p>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#businesses">Businesses</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <p class="copyright">
+                © 2026 MZG Connect. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+
+    <!-- BUSINESS DETAILS MODAL -->
+    <div class="modal" id="businessModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal" aria-label="Close">×</button>
+            <img id="modalImage" src="" alt="Business image">
+            <span class="eyebrow" id="modalCategory"></span>
+            <h2 id="modalName"></h2>
+            <p id="modalDescription"></p>
+            <p id="modalLocation"></p>
+            <p class="modal-note">
+                Business contact details can be added after verification.
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
