@@ -130,8 +130,23 @@ function displayBusinesses(list) {
         const button = document.createElement("button");
         button.className = "details-btn";
         button.textContent = "View Details →";
-        button.addEventListener("click", () => openBusinessModal(business.id));
+        button.addEventListener("click", () => {
+        const pages = 
+        {
+           1: "afc.html",
+           2: "sicilian.html",
+           3: "edenrobe.html",
+           4: "peshawari-silk.html",
+           5: "indus-hospital.html",
+           6: "dhq-hospital.html",
+           7: "time-school.html",
+           8: "skk-school.html",
+           9: "shades-of-beauty.html",
+           10: "global-computers.html"
+       };
 
+    window.location.href = pages[business.id];
+});
         info.append(category, name, description, location, button);
         card.append(image, info);
         businessGrid.appendChild(card);
