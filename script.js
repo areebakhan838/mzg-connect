@@ -30,7 +30,7 @@ const businesses = [
         category: "Shopping & Fashion",      
         description: "Discover beautiful Peshawari silk fabrics and traditional clothing with elegant designs.",
         location: "Muzaffargarh, Pakistan",
-        image: "images/peshawari-silk.jpg"
+        image: "images/peshawari-silk.jpeg"
     },
     {
         id: 5,
