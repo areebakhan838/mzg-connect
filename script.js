@@ -133,7 +133,7 @@ function displayBusinesses(list) {
         button.addEventListener("click", () => {
         const pages = 
         {
-           1: "afc.html",
+           1: "rizwan-pizza.html",
            2: "sicilian.html",
            3: "edenrobe.html",
            4: "peshawari-silk.html",
