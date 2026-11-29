@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peshawari Silk Center | MZG Connect</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .silk-page {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+      color: #172b4d;
+    }
+
+    .silk-hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+      background: #f0f5fb;
+      border-radius: 18px;
+      padding: 25px;
+    }
+
+    .silk-hero img {
+      width: 100%;
+      height: 330px;
+      object-fit: cover;
+      border-radius: 14px;
+    }
+
+    .silk-hero h1 {
+      color: #102a50;
+      font-size: 34px;
+    }
+
+    .silk-tag {
+      color: #a47b32;
+      font-weight: bold;
+    }
+
+    .silk-section {
+      margin-top: 35px;
+    }
+
+    .silk-section h2 {
+      color: #102a50;
+      margin-bottom: 15px;
+    }
+
+    .silk-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+
+    .silk-gallery img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .silk-info {
+      background: #f0f5fb;
+      padding: 22px;
+      border-radius: 14px;
+      line-height: 2;
+    }
+
+    .silk-btn {
+      display: inline-block;
+      padding: 12px 20px;
+      margin: 8px 5px 8px 0;
+      background: #102a50;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+
+    .silk-btn.gold {
+      background: #a47b32;
+    }
+
+    @media(max-width: 650px) {
+      .silk-hero {
+        grid-template-columns: 1fr;
+      }
+
+      .silk-gallery {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .silk-hero h1 {
+        font-size: 27px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="silk-page">
+
+    <a href="index.html">← Back to MZG Connect</a>
+
+    <section class="silk-hero">
+      <img src="images/peshawari-silk.jpg"
+           alt="Peshawari Silk Center">
+
+      <div>
+        <p class="silk-tag">SHOPPING & FASHION</p>
+        <h1>Peshawari Silk Center</h1>
+        <p>Explore traditional fabrics and clothing at this local Muzaffargarh business.</p>
+
+        <a class="silk-btn"
+           href="tel:+923467212494">Call Business</a>
+
+        <a class="silk-btn gold"
+           href="https://wa.me/923467212494"
+           target="_blank">WhatsApp</a>
+      </div>
+    </section>
+
+    <section class="silk-section">
+      <h2>About the Business</h2>
+      <p>
+        Peshawari Silk Center is listed as a clothing and fabric
+        business on Committee Road, Muzaffargarh.
+        Visit the shop to explore its available collection.
+      </p>
+    </section>
+
+    <section class="silk-section">
+      <h2>Photo Gallery</h2>
+
+      <div class="silk-gallery">
+        <img src="images/peshawari-silk.jpg" alt="Shop photo">
+        <img src="images/peshawari-silk-2.jpg" alt="Fabric collection">
+        <img src="images/peshawari-silk-3.jpg" alt="Clothing collection">
+      </div>
+    </section>
+
+    <section class="silk-section">
+      <h2>Contact & Location</h2>
+
+      <div class="silk-info">
+        <p><strong>Business:</strong> Peshawari Silk Center</p>
+        <p><strong>Address:</strong> Committee Road, Muzaffargarh, Punjab, Pakistan</p>
+        <p><strong>Phone:</strong> 0346 7212494</p>
+
+        <a class="silk-btn"
+           href="https://www.google.com/maps/search/?api=1&query=35CV%2BCFF%2C+Committee+Road%2C+Muzaffargarh"
+           target="_blank">
+          Get Directions
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
