@@ -2,11 +2,11 @@
 const businesses = [
     {
         id: 1,
-        name: "AFC Muzaffargarh",
+        name: "Rizwan Pizza Shop",
         category: "Food & Restaurants",
-        description: "A fast-food business listed in Muzaffargarh.",
+        description: "A local pizza shop in Muzaffargarh offering pizza and food services.",
         location: "Muzaffargarh, Punjab",
-        image: "images/afc.jpg"
+        image: "images/rizwan-pizza.jpeg"
     },
     {
         id: 2,

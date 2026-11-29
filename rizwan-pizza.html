@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rizwan Pizza Shop | MZG Connect</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f7fb;
+            color: #17243b;
+        }
+
+        header {
+            background: #102544;
+            padding: 18px 8%;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            min-height: 350px;
+            background:
+                linear-gradient(#101b2db0, #101b2db0),
+                url("images/rizwan-pizza.jpeg") center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 40px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            font-size: 17px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 45px 20px;
+        }
+
+        h2 {
+            color: #102544;
+            margin-bottom: 18px;
+        }
+
+        .about {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 35px;
+            line-height: 1.8;
+            box-shadow: 0 4px 15px #0000000c;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+            margin-bottom: 40px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .contact {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            line-height: 2;
+            box-shadow: 0 4px 15px #0000000c;
+        }
+
+        .contact a {
+            color: #1765a8;
+            text-decoration: none;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 25px;
+            background: #102544;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 7px;
+            text-decoration: none;
+        }
+
+        footer {
+            background: #102544;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .container {
+                padding: 30px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html">← Back to MZG Connect</a>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Rizwan Pizza Shop</h1>
+        <p>Discover a local food business in Muzaffargarh</p>
+    </div>
+</section>
+
+<main class="container">
+
+    <section class="about">
+        <h2>About the Business</h2>
+        <p>
+            Rizwan Pizza Shop is a local food business listed
+            on MZG Connect in Muzaffargarh, Punjab, Pakistan.
+            Explore its food offerings and contact the business
+            for further information.
+        </p>
+    </section>
+
+    <section>
+        <h2>Photo Gallery</h2>
+
+        <div class="gallery">
+            <img src="images/rizwan-pizza.jpeg"
+                 alt="Rizwan Pizza Shop"
+                 onerror="this.style.display='none'">
+
+            <img src="images/rizwan-pizza-2.jpeg"
+                 alt="Pizza"
+                 onerror="this.style.display='none'">
+
+            <video controls muted playsinline
+               style="width:100%; height:220px; object-fit:cover; border-radius:12px;">
+              <source src="images/rizwan-pizza-video.mp4" type="video/mp4">
+               Your browser does not support video.
+            </video>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Location & Contact</h2>
+
+        <p><strong>Business:</strong> Rizwan Pizza Shop</p>
+
+        <p><strong>Category:</strong> Food & Restaurants</p>
+
+        <p><strong>Location:</strong>
+            Muzaffargarh, Punjab, Pakistan
+        </p>
+
+        <p>
+            <strong>Phone:</strong>
+            Contact information not yet available.
+        </p>
+
+        <p>
+            <strong>Social Media:</strong>
+            Not yet available.
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Rizwan+Pizza+Shop+Muzaffargarh"
+           target="_blank">
+            Find on Google Maps →
+        </a>
+
+        <br>
+
+        <a href="index.html" class="back-btn">
+            Back to Home
+        </a>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 MZG Connect | Discover Local Businesses</p>
+</footer>
+
+</body>
+</html>
