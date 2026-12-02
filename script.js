@@ -135,14 +135,14 @@ function displayBusinesses(list) {
         {
            1: "rizwan-pizza.html",
            2: "sicilian.html",
-           3: "edenrobe.html",
+           3: "noor-falak.html",
            4: "peshawari-silk.html",
            5: "indus-hospital.html",
            6: "dhq-hospital.html",
            7: "time-school.html",
-           8: "skk-school.html",
+           8: "islamic-cadet.html",
            9: "shades-of-beauty.html",
-           10: "global-computers.html"
+           10: "custom-craze.html"
        };
 
     window.location.href = pages[business.id];
