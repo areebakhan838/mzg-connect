@@ -18,11 +18,11 @@ const businesses = [
     },
     {
         id: 3,
-        name: "edenrobe Muzaffargarh",
+        name: "Noor Falak Garments",
         category: "Shopping & Fashion",
         description: "Fashion and clothing retail brand.",
         location: "Muzaffargarh, Punjab",
-        image: "images/edenrobe.jpg"
+        image: "images/noor-falak.jpeg"
     },
     {
         id: 4,
@@ -38,7 +38,7 @@ const businesses = [
         category: "Healthcare",
         description: "Hospital and healthcare services.",
         location: "Muzaffargarh, Punjab",
-        image: "images/indus.jpg"
+        image: "images/indus.jpeg"
     },
     {
         id: 6,
@@ -57,12 +57,12 @@ const businesses = [
         image: "images/time-school.jpg"
     },
     {
-        id: 8,
-        name: "Sardar Kaury Khan Public Higher Secondary School",
+       id: 8,
+        name: "Islamic Cadet School & Academy System",
         category: "Education",
-        description: "A higher secondary educational institute.",
-        location: "Muzaffargarh, Punjab",
-        image: "images/skk.jpg"
+        description: "Islamic Cadet School & Academy System provides educational and academic learning opportunities for students.",
+        location: "Alipur Shumali, Muzaffargarh, Punjab, Pakistan",
+        image: "images/islamic-cadet-school.jpg"
     },
     {
         id: 9,
@@ -74,11 +74,11 @@ const businesses = [
     },
     {
         id: 10,
-        name: "Global Computers Muzaffargarh",
-        category: "Technology",
-        description: "Computer and technology-related business listing.",
-        location: "Muzaffargarh, Punjab",
-        image: "images/global-computers.jpg"
+        name: "Custom Craze",
+        category: "Shopping & Fashion",
+        description: "Personalized gifts, made with love! Explore customized photo frames, mugs, T-shirts and more.",
+        location: "Online Store",
+        image: "images/custom-craze.jpeg"
     }
 ];
 

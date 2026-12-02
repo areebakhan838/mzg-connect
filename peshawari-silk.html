@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -103,10 +104,32 @@
 
 <body>
 
+  <!-- MZG CONNECT NAVBAR -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">M</span>
+      <span>MZG <strong>Connect</strong></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation">☰</button>
+
+    <nav id="navLinks">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#categories">Categories</a>
+      <a href="index.html#businesses">Businesses</a>
+      <a href="index.html#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="index.html#contact" class="nav-button">
+      List Your Business
+    </a>
+  </header>
+
   <main class="silk-page">
 
-    <a href="index.html">← Back to MZG Connect</a>
-
+    <!-- HERO SECTION -->
     <section class="silk-hero">
       <img src="images/peshawari-silk.jpeg"
            alt="Peshawari Silk Center">
@@ -114,53 +137,112 @@
       <div>
         <p class="silk-tag">SHOPPING & FASHION</p>
         <h1>Peshawari Silk Center</h1>
-        <p>Explore traditional fabrics and clothing at this local Muzaffargarh business.</p>
+
+        <p>
+          Explore traditional fabrics and clothing
+          at this local Muzaffargarh business.
+        </p>
 
         <a class="silk-btn"
-           href="tel:+923467212494">Call Business</a>
+           href="tel:+923035783568"
+           target="_blank">Call Business</a>
 
-        <a class="silk-btn gold"
-           href="https://wa.me/923467212494"
+        <a class="silk-btn"
+           href="https://wa.me/923035783568"
            target="_blank">WhatsApp</a>
       </div>
     </section>
 
+    <!-- ABOUT SECTION -->
     <section class="silk-section">
       <h2>About the Business</h2>
+
       <p>
         Peshawari Silk Center is listed as a clothing and fabric
         business on Committee Road, Muzaffargarh.
-        Visit the shop to explore its available collection.
+        Visit the shop to explore its available collection
+        of traditional fabrics and clothing.
       </p>
     </section>
 
+    <!-- GALLERY SECTION -->
     <section class="silk-section">
       <h2>Photo Gallery</h2>
 
       <div class="silk-gallery">
-        <img src="images/peshawari-silk.jpeg" alt="Shop photo">
-        <img src="images/peshawari-silk-2.jpeg" alt="Fabric collection">
-        <img src="images/peshawari-silk-3.jpeg" alt="Clothing collection">
+        <img src="images/peshawari-silk-1.jpeg"
+             alt="Shop photo">
+
+        <img src="images/peshawari-silk-2.jpeg"
+             alt="Fabric collection">
+
+        <img src="images/peshawari-silk-3.jpeg"
+             alt="Clothing collection">
+
+        <img src="images/peshawari-silk-4.jpeg"
+             alt="Fabric collection">
+
+        <img src="images/peshawari-silk-5.jpeg"
+             alt="Fabric collection">
+
       </div>
     </section>
 
-    <section class="silk-section">
+    <!-- CONTACT SECTION -->
+    <section class="silk-section" id="contact">
       <h2>Contact & Location</h2>
 
       <div class="silk-info">
         <p><strong>Business:</strong> Peshawari Silk Center</p>
-        <p><strong>Address:</strong> Committee Road, Muzaffargarh, Punjab, Pakistan</p>
+
+        <p><strong>Category:</strong> Shopping & Fashion</p>
+
+        <p><strong>Address:</strong>
+          Kinwan Chowk model Bazar Muzaffargarh Garh
+        </p>
+
         <p><strong>Phone:</strong> 0346 7212494</p>
+
+        <a href="https://www.facebook.com/share/1CSksc9Wzg/Link"
+          target="_blank"
+          rel="noopener noreferrer"
+          style="
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          width: 48px;
+          height: 48px;
+          background: #1877f2;
+          color: white;
+          border-radius: 50%;
+          text-decoration: none;
+          font-size: 30px;
+          font-weight: bold; ">f</a>
+
+          <a class="silk-btn gold"
+           href="https://wa.me/923467212494"
+           target="_blank">WhatsApp</a>
+
 
         <a class="silk-btn"
            href="https://www.google.com/maps/search/?api=1&query=35CV%2BCFF%2C+Committee+Road%2C+Muzaffargarh"
            target="_blank">
           Get Directions
         </a>
+      
       </div>
     </section>
 
   </main>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
 
 </body>
 </html>

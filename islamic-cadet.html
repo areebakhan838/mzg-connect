@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Islamic Cadet School & Academy System | MZG Connect</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .cadet-page {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 20px;
+            color: #172b4d;
+        }
+
+        .cadet-hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            align-items: center;
+            background: #f0f5fb;
+            border-radius: 18px;
+            padding: 25px;
+        }
+
+        .cadet-hero img {
+            width: 100%;
+            height: 380px;
+            object-fit: cover;
+            border-radius: 14px;
+        }
+
+        .cadet-hero h1 {
+            color: #102a50;
+            font-size: 34px;
+        }
+
+        .cadet-tag {
+            color: #a47b32;
+            font-weight: bold;
+        }
+
+        .cadet-section {
+            margin-top: 35px;
+        }
+
+        .cadet-section h2 {
+            color: #102a50;
+            margin-bottom: 15px;
+        }
+
+        .cadet-gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .cadet-gallery img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .cadet-info {
+            background: #f0f5fb;
+            padding: 22px;
+            border-radius: 14px;
+            line-height: 2;
+        }
+
+        .cadet-btn {
+            display: inline-block;
+            padding: 12px 20px;
+            margin: 8px 5px 8px 0;
+            background: #102a50;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        .cadet-btn.gold {
+            background: #a47b32;
+        }
+
+        @media(max-width: 650px) {
+            .cadet-hero {
+                grid-template-columns: 1fr;
+            }
+
+            .cadet-gallery {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .cadet-hero h1 {
+                font-size: 27px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+    <a href="index.html#home" class="logo">
+        <span class="logo-icon">M</span>
+        <span>MZG <strong>Connect</strong></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation">☰</button>
+
+    <nav id="navLinks">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#categories">Categories</a>
+        <a href="index.html#businesses">Businesses</a>
+        <a href="index.html#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="index.html#contact" class="nav-button">
+        List Your Business
+    </a>
+
+</header>
+
+
+<main class="cadet-page">
+
+    <!-- HERO SECTION -->
+    <section class="cadet-hero">
+
+        <img src="images/islamic-cadet-school.jpg"
+             alt="Islamic Cadet School and Academy System">
+
+        <div>
+
+            <p class="cadet-tag">EDUCATION</p>
+
+            <h1>Islamic Cadet School & Academy System</h1>
+
+            <p>
+                An educational institution featured on MZG Connect.
+                Explore the school's academic updates and achievements.
+            </p>
+
+            <a href="tel:03017536978" class="cadet-btn gold">
+                Call Now
+            </a>
+
+            <a href="#contact" class="cadet-btn">
+                Contact
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="cadet-section">
+
+        <h2>About the Academy</h2>
+
+        <p>
+            Islamic Cadet School & Academy System is an educational
+            institution located in the Muzaffargarh area. The academy
+            provides an educational environment for students.
+            For further information about admissions and academic
+            programs, contact the institution directly.
+        </p>
+
+    </section>
+
+
+    <!-- GALLERY SECTION -->
+    <section class="cadet-section">
+
+        <h2>Photo Gallery</h2>
+
+        <div class="cadet-gallery">
+
+            <img src="images/islamic-cadet-1.jpeg"
+                 alt="Islamic Cadet School">
+
+            <img src="images/islamic-cadet-2.jpeg"
+                 alt="School picture">
+
+            <img src="images/islamic-cadet-3.jpeg"
+                 alt="Academy picture">
+
+            <img src="images/islamic-cadet-4.jpeg"
+                 alt="Academy picture">     
+            
+            <img src="images/islamic-cadet-5.jpeg"
+                 alt="Academy picture">  
+                 
+            <img src="images/islamic-cadet-6.jpeg"
+                 alt="Academy picture">
+
+            <img src="images/islamic-cadet-7.jpeg"
+                 alt="Academy picture">
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="cadet-section" id="contact">
+
+        <h2>Contact & Location</h2>
+
+        <div class="cadet-info">
+
+            <p>
+                <strong>Institution:</strong>
+                Islamic Cadet School & Academy System
+            </p>
+
+            <p>
+                <strong>Category:</strong>
+                Education
+            </p>
+
+            <p>
+                <strong>Address:</strong>
+                Alipur Shumali Road, Muzaffargarh, Punjab, Pakistan
+            </p>
+
+            <p>
+                <strong>Phone:</strong>
+                0301-7536978
+            </p>
+
+            <a href="tel:03017536978" class="cadet-btn gold">
+                Call Academy
+            </a>
+
+            <a href="https://wa.me/923017536978"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="cadet-btn">
+                WhatsApp
+            </a>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Alipur+Shumali+Road+Muzaffargarh+Pakistan"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="cadet-btn">
+                View on Google Maps
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+</script>
+
+</body>
+</html>

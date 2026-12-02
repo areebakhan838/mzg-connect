@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Craze | MZG Connect</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .craze-page {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+      color: #172b4d;
+    }
+
+    .craze-hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+      background: #f0f5fb;
+      border-radius: 18px;
+      padding: 25px;
+    }
+
+    .craze-hero img {
+      width: 100%;
+      height: 330px;
+      object-fit: cover;
+      border-radius: 14px;
+    }
+
+    .craze-hero h1 {
+      color: #102a50;
+      font-size: 34px;
+    }
+
+    .craze-tag {
+      color: #a47b32;
+      font-weight: bold;
+    }
+
+    .craze-section {
+      margin-top: 35px;
+    }
+
+    .craze-section h2 {
+      color: #102a50;
+      margin-bottom: 15px;
+    }
+
+    .craze-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+
+    .craze-gallery img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .craze-info {
+      background: #f0f5fb;
+      padding: 22px;
+      border-radius: 14px;
+      line-height: 2;
+    }
+
+    .craze-btn {
+      display: inline-block;
+      padding: 12px 20px;
+      margin: 8px 5px 8px 0;
+      background: #102a50;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+
+    .craze-btn.gold {
+      background: #a47b32;
+    }
+
+    .craze-social {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .craze-social a {
+      width: 48px;
+      height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      color: white;
+      text-decoration: none;
+      font-size: 25px;
+      font-weight: bold;
+    }
+
+    .craze-social .facebook {
+      background: #1877f2;
+    }
+
+    .craze-social .whatsapp {
+      background: #168b55;
+    }
+
+    .craze-social .phone {
+      background: #102a50;
+    }
+
+    @media(max-width: 650px) {
+      .craze-hero {
+        grid-template-columns: 1fr;
+      }
+
+      .craze-gallery {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .craze-hero h1 {
+        font-size: 27px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- MZG CONNECT NAVBAR -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">M</span>
+      <span>MZG <strong>Connect</strong></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation">☰</button>
+
+    <nav id="navLinks">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#categories">Categories</a>
+      <a href="index.html#businesses">Businesses</a>
+      <a href="index.html#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="index.html#contact" class="nav-button">
+      List Your Business
+    </a>
+  </header>
+
+  <main class="craze-page">
+
+    <!-- HERO SECTION -->
+    <section class="craze-hero">
+      <img src="images/custom-craze.jpeg"
+           alt="Custom Craze Logo">
+
+      <div>
+        <p class="craze-tag">SHOPPING & FASHION</p>
+        <h1>Custom Craze</h1>
+
+        <p>
+          Personalized gifts, made with love!
+          Explore customized photo frames, mugs,
+          T-shirts and many more creative gift items.
+        </p>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="craze-section">
+      <h2>About the Business</h2>
+
+      <p>
+        Custom Craze is an online personalized gift store
+        offering creative and customized products for
+        different occasions. From memorable photo frames
+        and customized mugs to personalized T-shirts,
+        the store helps make every gift special.
+      </p>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section class="craze-section">
+      <h2>Photo Gallery</h2>
+
+      <div class="craze-gallery">
+        <img src="images/custom-craze-1.jpeg"
+             alt="Custom Craze">
+
+        <img src="images/custom-craze-2.jpeg"
+             alt="Customized gifts">
+
+        <img src="images/custom-craze-3.jpeg"
+             alt="Personalized products">
+
+        <img src="images/custom-craze-4.jpeg"
+             alt="Personalized products">
+
+        <img src="images/custom-craze-5.jpeg"
+              alt="Personalized products">
+        
+        <img src="images/custom-craze-6.jpeg"
+              alt="Personalized products">
+
+         <img src="images/custom-craze-7.jpeg"
+              alt="Personalized products">  
+              
+         <img src="images/custom-craze-8.jpeg"
+              alt="Personalized products">     
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="craze-section" id="contact">
+      <h2>Contact & Location</h2>
+
+      <div class="craze-info">
+
+        <p><strong>Business:</strong> Custom Craze</p>
+
+        <p><strong>Category:</strong> Shopping & Fashion</p>
+
+        <p><strong>Business Type:</strong> Online Store</p>
+
+        <p><strong>Location:</strong> Opposite Punjab Bank National Skills Institute JhungMor Road Muzaffargarh</p>
+
+        <p><strong>Products:</strong>
+          Photo Frames, Mugs, T-Shirts & More
+        </p>
+
+        <p><strong>Contact:</strong>
+           +92 313 3322120
+        </p>
+
+        <!-- SOCIAL MEDIA ICONS -->
+        <div class="craze-social">
+
+          <a href="YOUR_FACEBOOK_LINK"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="facebook"
+             aria-label="Facebook">f</a>
+
+          <a href="https://wa.me/923133322120" class="whatsapp" target="_blank" aria-label="WhatsApp">
+             <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+             <circle cx="256" cy="245" r="220" fill="#ffffff"/>
+             <path d="M90 390 L65 465 L165 438 A220 220 0 1 0 90 390Z" fill="#25D366"/>
+             <circle cx="256" cy="238" r="180" fill="#25D366"/>
+             <path d="M190 145 C180 145 165 165 165 185 C165 260 250 345 325 345 C345 345 365 325 365 310 L365 285 L305 255 L280 285 C255 280 220 245 215 220 L245 195 L215 145Z" fill="white"/>
+             </svg></a>
+
+          <a href="tel:923133322120"
+             class="phone"
+             aria-label="Call">☎</a>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
+
+</body>
+</html>
